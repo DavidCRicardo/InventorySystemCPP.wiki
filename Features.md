@@ -1,4 +1,4 @@
-# Inventory System features
+# Overview
 
 *  Double-Click on one Item to Use it.
 *  Drag And Drop is available between different slots (It includes Inventory, Container, and Profile).
@@ -21,9 +21,5 @@
 **With Container open:**
 * By using one item on Inventory, consumable or equipment, it will be deposited in the container
 * By using one item on Container, consumable or equipment, it will be added to the inventory
-
-/************************/
-
-Working on ... 
-1. Equip from Container
-2. Unequip to Container
+* Equip from Container by dragging
+* Unequip to Container by dragging
