@@ -1,12 +1,12 @@
 # Inventory System features
 
-*  Double Click on one Item to Use it.
+*  Double-Click on one Item to Use it.
 *  Drag And Drop is available between different slots (It includes Inventory, Container, and Profile).
 
 ***
 
 
-### More details are below:
+### More details:
 
 * Move Items on Inventory between different slots
 * Move Items on Container between different slots
