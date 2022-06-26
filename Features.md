@@ -2,6 +2,8 @@
 
 *  Double-Click on one Item to Use it.
 *  Drag And Drop is available between different slots (It includes Inventory, Container, and Profile).
+*  Equipped Items will influence on Player Attributes, be visible on character and everyone can see it.
+*  Deposited Items on Container is visible for everyone, and everyone can take them.
 
 ***
 
