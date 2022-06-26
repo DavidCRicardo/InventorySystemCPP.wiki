@@ -6,7 +6,7 @@
 ***
 
 
-### More details are below:
+# More details are below:
 
 * Move Items on Inventory between different slots
 * Move Items on Container between different slots
