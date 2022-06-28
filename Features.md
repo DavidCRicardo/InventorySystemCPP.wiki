@@ -8,17 +8,17 @@
 ***
 
 
-### More details
+**More details**
 
 * Move Items on Inventory between different slots
 * Move Items on Container between different slots
 
-**Without Container open:**
+Without Container open:
 
 * Equip and Unequip Items by dragging the item and by using it
 * On Consumable items, by using them, one unit will be lost (consuming the item after all)
 
-**With Container open:**
+With Container open:
 * By using one item on Inventory, consumable or equipment, it will be deposited in the container
 * By using one item on Container, consumable or equipment, it will be added to the inventory
 * Equip from Container by dragging
