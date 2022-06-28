@@ -1,4 +1,4 @@
-## Overview
+Current features present on the demo:
 
 *  Double-Click on one Item to Use it.
 *  Drag And Drop is available between different slots (It includes Inventory, Container, and Profile).
