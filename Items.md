@@ -1,4 +1,9 @@
-# Equipments
+Below are listed all the items present on the demo.
+
+***
+
+
+## Equipments
 
 * Simple Axe
 * Cardboard Boots
@@ -8,7 +13,7 @@
 
 _All the equipment items will have different attributes. Player's Attributes doesn't influence on the demo._
 
-# Consumables
+## Consumables
 * Red Apple
 * Green Apple 
 * Bread
