@@ -1,4 +1,4 @@
-Current features present on the demo:
+# Current features present on the demo:
 
 *  Double-Click on one Item to Use it.
 *  Drag And Drop is available between different slots (It includes Inventory, Container, and Profile).
@@ -23,3 +23,12 @@ With Container open:
 * By using one item on Container, consumable or equipment, it will be added to the inventory
 * Equip from Container by dragging
 * Unequip to Container by dragging
+
+## Inventory
+You can change the number of slots on:
+* Player Inventory on EquipmentComponent.cpp
+![image](https://user-images.githubusercontent.com/34064130/179315493-3b0de5cc-6f64-4f27-ba15-204a29e112ea.png)
+* Container Inventory on Details Panel in Editor
+![image](https://user-images.githubusercontent.com/34064130/179315569-58ac8641-e747-44bf-a82b-b78fdc2a1034.png)
+
+
