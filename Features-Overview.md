@@ -26,11 +26,11 @@ With Container open:
 
 ## Inventory
 You can change the number of slots on:
-* Player Inventory on EquipmentComponent.cpp
+* **Player Inventory** on EquipmentComponent.cpp
 
 ![image](https://user-images.githubusercontent.com/34064130/179315493-3b0de5cc-6f64-4f27-ba15-204a29e112ea.png)
 
-* Container Inventory on Details Panel in Editor
+* **Container Inventory** by clicking on the actor and editing the Details Panel in Editor
 
 ![image](https://user-images.githubusercontent.com/34064130/179315569-58ac8641-e747-44bf-a82b-b78fdc2a1034.png)
 
