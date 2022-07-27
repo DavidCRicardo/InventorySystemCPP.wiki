@@ -30,11 +30,15 @@ You can change the number of slots on:
 
 ![image](https://user-images.githubusercontent.com/34064130/179315493-3b0de5cc-6f64-4f27-ba15-204a29e112ea.png)
 
+Examples: 
+
+![image](https://user-images.githubusercontent.com/34064130/181296329-ffa9e220-e27e-4796-ba77-e56a521b156f.png)
+
 * **Container Inventory** by clicking on the actor and editing the Details Panel in Editor
 
 ![image](https://user-images.githubusercontent.com/34064130/179315569-58ac8641-e747-44bf-a82b-b78fdc2a1034.png)
 
-Example:
+Examples:
 
 ![image](https://user-images.githubusercontent.com/34064130/181296266-dee85cb6-4853-471c-8160-955bb8e192e2.png)
-![image](https://user-images.githubusercontent.com/34064130/181296329-ffa9e220-e27e-4796-ba77-e56a521b156f.png)
+
