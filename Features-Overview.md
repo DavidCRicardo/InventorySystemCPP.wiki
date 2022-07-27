@@ -35,5 +35,6 @@ You can change the number of slots on:
 ![image](https://user-images.githubusercontent.com/34064130/179315569-58ac8641-e747-44bf-a82b-b78fdc2a1034.png)
 
 Example:
+
 ![image](https://user-images.githubusercontent.com/34064130/181295224-c1e08a38-ac67-4b76-af49-5bc61301237d.png)
 
