@@ -3,7 +3,7 @@ It's also available a brief explanation about how to create your own items using
 
 ***
 
-# Types
+# Type
 * Miscellaneous
 * Equipment
 * Consumable
@@ -26,6 +26,19 @@ _All the equipment items will have different attributes. Player's Attributes doe
 * Hambone
 
 _At the moment, all the consumable items doesn't influence on the demo_
+
+# Quality
+* Common
+* UnCommon
+* Rare
+* Epic
+* Legendary
+
+# Equipment Slots
+* Weapon
+* Chest	
+* Feet
+* Hands	
 
 # How to Create Items 
 ## Using BP
