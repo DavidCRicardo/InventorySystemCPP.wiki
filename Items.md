@@ -58,10 +58,25 @@ Set a name and Create Class.
 ![image](https://user-images.githubusercontent.com/34064130/181905360-82a79d24-ce4b-4690-a5e0-eac793f549c8.png)
 
 On code, it will need necessary to set ID and StaticMesh for that Item.
-(We could initialize all the item by hand, but on this project, they are all being loaded from one DataTable using the previous ID).
+
+_We could initialize all the item by hand, but on this project, they are all being loaded from one DataTable using the previous ID. _
+_More details about updating DataTable on the next section._
 
 ![image](https://user-images.githubusercontent.com/34064130/181905475-71615196-8aef-40e9-85b9-846524c5b476.png)
 
 Finally, it is possible to drag and drop our new item easily to the world.
 
 ![image](https://user-images.githubusercontent.com/34064130/181906114-f954bdb9-f4d9-4895-a947-d49eb712f259.png)
+
+## Updating DataTable
+If you are loading the items information through a DataTable, you will need to update it with the new item.
+
+Add new row for our new item
+
+![image](https://user-images.githubusercontent.com/34064130/181906517-604fc991-ffc7-4256-a5d2-60e763b35732.png)
+
+Set all the information that you wish.
+
+![image](https://user-images.githubusercontent.com/34064130/181906537-a287db9e-bb1e-4e99-b3b8-542f0a1ae695.png)
+
+_Both on BP and C++ Class, it's only necessary to set our ID._
