@@ -69,7 +69,7 @@ Finally, it is possible to drag and drop our new item easily to the world.
 ![image](https://user-images.githubusercontent.com/34064130/181906114-f954bdb9-f4d9-4895-a947-d49eb712f259.png)
 
 ## Updating DataTable
-If you are loading the items information through a DataTable, you will need to update it with the new item.
+If you are loading the items' information through a DataTable, you will need to update it with the new item.
 
 Add new row for our new item
 
