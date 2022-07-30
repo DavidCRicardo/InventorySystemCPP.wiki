@@ -3,7 +3,7 @@ Below are listed all the items present on the demo.
 ***
 
 
-## Equipments
+# Equipments
 
 * Simple Axe
 * Cardboard Boots
@@ -22,9 +22,9 @@ _All the equipment items will have different attributes. Player's Attributes doe
 
 _At the moment, all the consumable items doesn't influence on the demo_
 
-### How to Create Items in BP
+## How to Create Items in BP
 _work in progress..._
-### How to Create Items in C++
+## How to Create Items in C++
 New C++ Class
 
 ![image](https://user-images.githubusercontent.com/34064130/181905248-0387ac3d-0967-4c97-8b82-e33b4297fb15.png)
