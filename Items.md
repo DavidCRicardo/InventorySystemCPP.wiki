@@ -1,4 +1,5 @@
 Below are listed all the items present on the demo.
+It's also available a brief explanation about how to create your own items using, whether BP or C++.
 
 ***
 
